@@ -5082,7 +5082,7 @@
                         "if_true": {
                           "type": "minecraft:noise_threshold",
                           "max_threshold": 1.7976931348623157e+308,
-                          "min_threshold": 0.0,
+                          "min_threshold": 0,
                           "noise": "minecraft:surface_swamp"
                         },
                         "then_run": {
@@ -6014,8 +6014,7 @@
                           "type": "minecraft:biome",
                           "biome_is": [
                             "minecraft:ice_spikes",
-                            "terralith:snowy_cherry_grove",
-                            "terralith:icy_spires"
+                            "terralith:snowy_cherry_grove"
                           ]
                         },
                         "then_run": {
@@ -6679,7 +6678,6 @@
                       "invert": {
                         "type": "minecraft:biome",
                         "biome_is": [
-                          "terralith:comment_dont_generate_strips_here",
                           "terralith:alpha_islands",
                           "terralith:alpha_islands_winter",
                           "terralith:lavender_forest",
