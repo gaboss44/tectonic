@@ -52,10 +52,10 @@ public class TectonicNeoforge {
 
     private void registerDensityFunctionTypes(final RegisterEvent event) {
         event.register(Registries.DENSITY_FUNCTION_TYPE, helper -> {
-            helper.register(id("config_clamp"), ConfigClamp.CODEC_HOLDER.codec());
-            helper.register(id("config_constant"), ConfigConstant.CODEC_HOLDER.codec());
-            helper.register(id("config_noise"), ConfigNoise.CODEC_HOLDER.codec());
-            helper.register(id("invert"), Invert.CODEC_HOLDER.codec());
+            helper.register(id("config_clamp"), ConfigClamp.DATA_CODEC);
+            helper.register(id("config_constant"), ConfigConstant.DATA_CODEC);
+            helper.register(id("config_noise"), ConfigNoise.DATA_CODEC);
+            helper.register(id("invert"), Invert.DATA_CODEC);
         });
         event.register(Registries.PLACEMENT_MODIFIER_TYPE, helper -> {
             helper.register(id("height_stabilized_count"), HeightStabilizedCount.CODEC);

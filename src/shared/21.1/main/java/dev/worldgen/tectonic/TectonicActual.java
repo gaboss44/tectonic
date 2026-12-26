@@ -10,7 +10,6 @@ import dev.worldgen.tectonic.worldgen.densityfunction.ConfigNoise;
 import dev.worldgen.tectonic.worldgen.densityfunction.Invert;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.nbt.CompoundTag;
-import net.minecraft.world.level.levelgen.DensityFunction;
 import net.msrandom.multiplatform.annotations.Actual;
 import net.msrandom.multiplatform.annotations.Expect;
 
@@ -28,7 +27,7 @@ public class TectonicActual {
     }
     
     @Actual
-    public static void registerDensityFunctionTypes(BiConsumer<String, MapCodec<? extends DensityFunction>> consumer) {
+    public static void registerDensityFunctionTypes(BiConsumer<String, MapCodec<?>> consumer) {
         consumer.accept("config_clamp", ConfigClamp.DATA_CODEC);
         consumer.accept("config_constant", ConfigConstant.DATA_CODEC);
         consumer.accept("config_noise", ConfigNoise.DATA_CODEC);

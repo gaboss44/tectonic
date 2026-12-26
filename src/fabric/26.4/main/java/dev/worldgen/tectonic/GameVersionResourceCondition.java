@@ -6,7 +6,7 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.fabricmc.fabric.api.resource.conditions.v1.ResourceCondition;
 import net.fabricmc.fabric.api.resource.conditions.v1.ResourceConditionType;
 import net.fabricmc.loader.api.FabricLoader;
-import net.minecraft.resources.RegistryOps;
+import net.minecraft.core.HolderGetter;
 
 import java.util.List;
 import java.util.Optional;
@@ -34,7 +34,7 @@ public record GameVersionResourceCondition(
     }
 
     @Override
-    public boolean test(RegistryOps.RegistryInfoLookup lookup) {
+    public boolean test(HolderGetter.Provider lookup) {
         String gameVersion = FabricLoader.getInstance().getModContainer("minecraft")
             .map(container -> container.getMetadata().getVersion().getFriendlyString())
             .orElse("");

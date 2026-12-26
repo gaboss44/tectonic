@@ -1,57 +1,66 @@
 package dev.worldgen.tectonic.worldgen.densityfunction;
 
 import com.mojang.serialization.MapCodec;
-import net.minecraft.util.KeyDispatchDataCodec;
-import net.minecraft.world.level.levelgen.DensityFunction;
+import net.minecraft.util.Interval;
+import net.minecraft.world.level.levelgen.densityfunction.DensityBuffer;
+import net.minecraft.world.level.levelgen.densityfunction.DensityFunction;
+import net.minecraft.world.level.levelgen.densityfunction.DensitySampler;
+import net.minecraft.world.level.levelgen.densityfunction.DensityVolume;
+import net.minecraft.world.level.levelgen.densityfunction.DfRewriteRule;
+import net.minecraft.world.level.levelgen.densityfunction.SamplerContext;
 
-public record Invert(DensityFunction input, double min, double max) implements DensityFunction {
-    public static final MapCodec<Invert> DATA_CODEC = DensityFunction.CODEC.fieldOf("argument").xmap(Invert::create, Invert::input);
-    public static KeyDispatchDataCodec<Invert> CODEC_HOLDER = KeyDispatchDataCodec.of(DATA_CODEC);
+public record Invert(DensityFunction input) implements DensityFunction {
+    public static final MapCodec<Invert> DATA_CODEC =
+        DensityFunction.CODEC.fieldOf("argument").xmap(Invert::new, Invert::input);
 
     public static Invert create(DensityFunction input) {
-        double min = input.minValue();
-        double max = input.maxValue();
-        if (min < 0 && max > 0) {
-            return new Invert(input, Double.NEGATIVE_INFINITY, Double.POSITIVE_INFINITY);
+        return new Invert(input);
+    }
+
+    public double transform(double value) {
+        return 1.0 / value;
+    }
+
+    @Override
+    public DensitySampler compileSampler(DensityFunction.CompileContext context) {
+        return new Sampler(input.compileSampler(context));
+    }
+
+    @Override
+    public DensityFunction rewriteChildren(DfRewriteRule rule) {
+        DensityFunction nextInput = rule.rewrite(input);
+        return nextInput == input ? this : create(nextInput);
+    }
+
+    @Override
+    public Interval range() {
+        Interval inputRange = input.range();
+        if (inputRange.isNaI()) return Interval.NaI;
+        if (inputRange.min() <= 0.0F && inputRange.max() >= 0.0F) return Interval.INFINITE;
+        float a = 1.0F / inputRange.min();
+        float b = 1.0F / inputRange.max();
+        return Interval.of(Math.min(a, b), Math.max(a, b));
+    }
+
+    @Override
+    public int domainAxes() {
+        return input.domainAxes();
+    }
+
+    @Override
+    public MapCodec<Invert> codec() {
+        return DATA_CODEC;
+    }
+
+    private record Sampler(DensitySampler input) implements DensitySampler {
+        @Override
+        public void sampleVolume(SamplerContext context, DensityBuffer outputBuffer, DensityVolume volume) {
+            DensitySampler.sampleVolumeNaive(context, outputBuffer, volume, this);
         }
-        return new Invert(input, min, max);
-    }
 
-    public double transform(double d) {
-        return 1.0 / d;
-    }
-
-    @Override
-    public double compute(FunctionContext functionContext) {
-        return this.transform(this.input().compute(functionContext));
-    }
-
-    @Override
-    public void fillArray(double[] densities, ContextProvider context) {
-        this.input().fillArray(densities, context);
-
-        for (int i = 0; i < densities.length; i++) {
-            densities[i] = this.transform(densities[i]);
+        @Override
+        public float sampleValue(SamplerContext context, int blockX, int blockY, int blockZ) {
+            return (float) (1.0 / input.sampleValue(context, blockX, blockY, blockZ));
         }
-    }
-    
-    @Override
-    public DensityFunction mapChildren(Visitor visitor) {
-        return create(visitor.apply(this.input));
-    }
-
-    @Override
-    public double minValue() {
-        return this.min;
-    }
-
-    @Override
-    public double maxValue() {
-        return this.max;
-    }
-
-    @Override
-    public KeyDispatchDataCodec<? extends DensityFunction> codec() {
-        return CODEC_HOLDER;
     }
 }

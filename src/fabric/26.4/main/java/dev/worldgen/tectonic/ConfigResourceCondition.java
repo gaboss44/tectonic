@@ -5,7 +5,7 @@ import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.fabricmc.fabric.api.resource.conditions.v1.ResourceCondition;
 import net.fabricmc.fabric.api.resource.conditions.v1.ResourceConditionType;
-import net.minecraft.resources.RegistryOps;
+import net.minecraft.core.HolderGetter;
 
 public record ConfigResourceCondition(String key) implements ResourceCondition {
 	public static final MapCodec<ConfigResourceCondition> CODEC = RecordCodecBuilder.mapCodec(instance -> instance.group(
@@ -19,7 +19,7 @@ public record ConfigResourceCondition(String key) implements ResourceCondition {
 	}
 	
 	@Override
-	public boolean test(RegistryOps.RegistryInfoLookup lookup) {
+	public boolean test(HolderGetter.Provider lookup) {
 		return Tectonic.CONFIG.getState().test(this.key);
 	}
 }

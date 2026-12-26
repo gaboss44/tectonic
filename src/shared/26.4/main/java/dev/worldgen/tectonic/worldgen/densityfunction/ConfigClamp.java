@@ -2,8 +2,15 @@ package dev.worldgen.tectonic.worldgen.densityfunction;
 
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
-import net.minecraft.util.KeyDispatchDataCodec;
-import net.minecraft.world.level.levelgen.DensityFunction;
+import net.minecraft.util.Interval;
+import net.minecraft.world.level.levelgen.densityfunction.DensityBuffer;
+import net.minecraft.world.level.levelgen.densityfunction.DensityFunction;
+import net.minecraft.world.level.levelgen.densityfunction.DensitySampler;
+import net.minecraft.world.level.levelgen.densityfunction.DensityVolume;
+import net.minecraft.world.level.levelgen.densityfunction.DfRewriteRule;
+import net.minecraft.world.level.levelgen.densityfunction.SamplerContext;
+
+import java.util.List;
 
 public record ConfigClamp(DensityFunction input, DensityFunction min, DensityFunction max) implements DensityFunction {
     public static final MapCodec<ConfigClamp> DATA_CODEC = RecordCodecBuilder.mapCodec(instance -> instance.group(
@@ -11,35 +18,49 @@ public record ConfigClamp(DensityFunction input, DensityFunction min, DensityFun
         DensityFunction.CODEC.fieldOf("min").forGetter(ConfigClamp::min),
         DensityFunction.CODEC.fieldOf("max").forGetter(ConfigClamp::max)
     ).apply(instance, ConfigClamp::new));
-    public static KeyDispatchDataCodec<ConfigClamp> CODEC_HOLDER = KeyDispatchDataCodec.of(DATA_CODEC);
 
     @Override
-    public double compute(FunctionContext context) {
-        return Math.min(Math.max(this.input.compute(context), this.min.compute(context)), this.max.compute(context));
+    public DensitySampler compileSampler(DensityFunction.CompileContext context) {
+        return new Sampler(input.compileSampler(context), min.compileSampler(context), max.compileSampler(context));
     }
 
     @Override
-    public void fillArray(double[] densities, ContextProvider context) {
-        context.fillAllDirectly(densities, this);
-    }
-    
-    @Override
-    public DensityFunction mapChildren(Visitor visitor) {
-        return new ConfigClamp(visitor.apply(input), visitor.apply(min), visitor.apply(max));
-    }
-
-    @Override
-    public double minValue() {
-        return this.min.minValue();
+    public DensityFunction rewriteChildren(DfRewriteRule rule) {
+        DensityFunction nextInput = rule.rewrite(input);
+        DensityFunction nextMin = rule.rewrite(min);
+        DensityFunction nextMax = rule.rewrite(max);
+        return nextInput == input && nextMin == min && nextMax == max
+            ? this
+            : new ConfigClamp(nextInput, nextMin, nextMax);
     }
 
     @Override
-    public double maxValue() {
-        return this.max.maxValue();
+    public Interval range() {
+        return Interval.encapsulating(List.of(input.range(), min.range(), max.range()));
     }
 
     @Override
-    public KeyDispatchDataCodec<? extends DensityFunction> codec() {
-        return CODEC_HOLDER;
+    public int domainAxes() {
+        return input.domainAxes() | min.domainAxes() | max.domainAxes();
+    }
+
+    @Override
+    public MapCodec<ConfigClamp> codec() {
+        return DATA_CODEC;
+    }
+
+    private record Sampler(DensitySampler input, DensitySampler min, DensitySampler max) implements DensitySampler {
+        @Override
+        public void sampleVolume(SamplerContext context, DensityBuffer outputBuffer, DensityVolume volume) {
+            DensitySampler.sampleVolumeNaive(context, outputBuffer, volume, this);
+        }
+
+        @Override
+        public float sampleValue(SamplerContext context, int blockX, int blockY, int blockZ) {
+            float value = input.sampleValue(context, blockX, blockY, blockZ);
+            float lower = min.sampleValue(context, blockX, blockY, blockZ);
+            float upper = max.sampleValue(context, blockX, blockY, blockZ);
+            return Math.min(Math.max(value, lower), upper);
+        }
     }
 }

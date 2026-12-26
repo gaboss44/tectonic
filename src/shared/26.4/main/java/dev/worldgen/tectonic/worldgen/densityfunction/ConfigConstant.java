@@ -4,50 +4,57 @@ import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import dev.worldgen.tectonic.Tectonic;
-import net.minecraft.util.KeyDispatchDataCodec;
-import net.minecraft.world.level.levelgen.DensityFunction;
-import net.minecraft.world.level.levelgen.DensityFunctions;
-
-import java.util.Arrays;
+import net.minecraft.util.Interval;
+import net.minecraft.world.level.levelgen.densityfunction.DensityBuffer;
+import net.minecraft.world.level.levelgen.densityfunction.DensityFunction;
+import net.minecraft.world.level.levelgen.densityfunction.DensitySampler;
+import net.minecraft.world.level.levelgen.densityfunction.DensityVolume;
+import net.minecraft.world.level.levelgen.densityfunction.DfRewriteRule;
+import net.minecraft.world.level.levelgen.densityfunction.SamplerContext;
 
 public record ConfigConstant(double value) implements DensityFunction {
-    public static MapCodec<ConfigConstant> DATA_CODEC = RecordCodecBuilder.mapCodec(instance -> instance.group(
+    public static final MapCodec<ConfigConstant> DATA_CODEC = RecordCodecBuilder.mapCodec(instance -> instance.group(
         Codec.STRING.fieldOf("key").forGetter(df -> "")
     ).apply(instance, ConfigConstant::create));
-
-    public static KeyDispatchDataCodec<ConfigConstant> CODEC_HOLDER = KeyDispatchDataCodec.of(DATA_CODEC);
 
     public static ConfigConstant create(String key) {
         return new ConfigConstant(Tectonic.CONFIG.getState().getValue(key));
     }
 
     @Override
-    public double compute(FunctionContext context) {
-        return value;
+    public DensitySampler compileSampler(DensityFunction.CompileContext context) {
+        return new Sampler((float) value);
     }
 
     @Override
-    public void fillArray(double[] doubles, ContextProvider contextProvider) {
-        Arrays.fill(doubles, value);
-    }
-    
-    @Override
-    public DensityFunction mapChildren(Visitor visitor) {
-        return DensityFunctions.constant(value);
-    }
-    
-    @Override
-    public double minValue() {
-        return value;
+    public DensityFunction rewriteChildren(DfRewriteRule rule) {
+        return this;
     }
 
     @Override
-    public double maxValue() {
-        return value;
+    public Interval range() {
+        return Interval.ofExact((float) value);
     }
 
     @Override
-    public KeyDispatchDataCodec<? extends DensityFunction> codec() {
-        return CODEC_HOLDER;
+    public int domainAxes() {
+        return 0;
+    }
+
+    @Override
+    public MapCodec<ConfigConstant> codec() {
+        return DATA_CODEC;
+    }
+
+    private record Sampler(float value) implements DensitySampler {
+        @Override
+        public void sampleVolume(SamplerContext context, DensityBuffer outputBuffer, DensityVolume volume) {
+            outputBuffer.fill(value);
+        }
+
+        @Override
+        public float sampleValue(SamplerContext context, int blockX, int blockY, int blockZ) {
+            return value;
+        }
     }
 }

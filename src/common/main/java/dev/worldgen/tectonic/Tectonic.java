@@ -6,7 +6,6 @@ import dev.worldgen.tectonic.config.ConfigState;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.Identifier;
-import net.minecraft.world.level.levelgen.DensityFunction;
 import net.msrandom.multiplatform.annotations.Expect;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -52,7 +51,7 @@ public class Tectonic {
     public static boolean canRunCommand(CommandSourceStack stack);
 
     @Expect
-    public static void registerDensityFunctionTypes(BiConsumer<String, MapCodec<? extends DensityFunction>> consumer);
+    public static void registerDensityFunctionTypes(BiConsumer<String, MapCodec<?>> consumer);
     
 
     public static boolean isEnabled() {

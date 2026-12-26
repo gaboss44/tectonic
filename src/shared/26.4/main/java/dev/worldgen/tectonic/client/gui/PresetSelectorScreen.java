@@ -1,7 +1,7 @@
 package dev.worldgen.tectonic.client.gui;
 
 import dev.worldgen.apollib.client.gui.ApollibConfigScreen;
-import dev.worldgen.lithostitched.impl.LithostitchedPlatform;
+import dev.worldgen.lithostitched.impl.platform.LithostitchedPlatform;
 import dev.worldgen.tectonic.Tectonic;
 import dev.worldgen.tectonic.config.ConfigPresets;
 import dev.worldgen.tectonic.config.ConfigState;
