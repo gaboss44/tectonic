@@ -1,6 +1,9 @@
 {
   "pack": {
-    "supported_formats": [1,999],
+    "supported_formats": [
+      1,
+      999
+    ],
     "min_format": 1,
     "max_format": 999,
     "pack_format": 15,
@@ -22,27 +25,57 @@
     "entries": [
       {
         "directory": "overlay.mod",
-        "formats": [1, 999],
+        "formats": [
+          1,
+          999
+        ],
         "min_format": 1,
         "max_format": 999
       },
       {
         "directory": "overlay.1_21_9_mod",
-        "formats": [82, 999],
+        "formats": [
+          82,
+          999
+        ],
         "min_format": 82,
         "max_format": 999
       },
       {
         "directory": "overlay.1_21_9",
-        "formats": [82, 999],
+        "formats": [
+          82,
+          999
+        ],
         "min_format": 82,
         "max_format": 999
       },
       {
         "directory": "overlay.26_2",
-        "formats": [107, 999],
+        "formats": [
+          107,
+          120
+        ],
         "min_format": 107,
-        "max_format": 999
+        "max_format": 120
+      },
+      {
+        "directory": "overlay.26_4",
+        "formats": [
+          129,
+          129
+        ],
+        "min_format": 129,
+        "max_format": 129
+      },
+      {
+        "directory": "overlay.mod.26_4",
+        "formats": [
+          129,
+          129
+        ],
+        "min_format": 129,
+        "max_format": 129
       }
     ]
   },
@@ -50,7 +83,10 @@
     "entries": [
       {
         "directory": "overlay.no_carvers",
-        "formats": [1, 999],
+        "formats": [
+          1,
+          999
+        ],
         "min_format": 1,
         "max_format": 999,
         "neoforge:conditions": [
@@ -62,7 +98,10 @@
       },
       {
         "directory": "overlay.ore_fix",
-        "formats": [1, 999],
+        "formats": [
+          1,
+          999
+        ],
         "min_format": 1,
         "max_format": 999,
         "neoforge:conditions": [
@@ -74,7 +113,10 @@
       },
       {
         "directory": "overlay.ultrasmooth",
-        "formats": [1, 999],
+        "formats": [
+          1,
+          999
+        ],
         "min_format": 1,
         "max_format": 999,
         "neoforge:conditions": [
@@ -86,7 +128,10 @@
       },
       {
         "directory": "overlay.terratonic",
-        "formats": [1, 999],
+        "formats": [
+          1,
+          999
+        ],
         "min_format": 1,
         "max_format": 999,
         "neoforge:conditions": [
@@ -98,13 +143,91 @@
       },
       {
         "directory": "overlay.clifftree",
-        "formats": [1, 999],
+        "formats": [
+          1,
+          999
+        ],
         "min_format": 1,
         "max_format": 999,
         "neoforge:conditions": [
           {
             "type": "neoforge:mod_loaded",
             "modid": "mr_clifftree"
+          }
+        ]
+      },
+      {
+        "directory": "overlay.terratonic.26_4",
+        "formats": [
+          129,
+          129
+        ],
+        "min_format": 129,
+        "max_format": 129,
+        "neoforge:conditions": [
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "terralith"
+          }
+        ]
+      },
+      {
+        "directory": "overlay.clifftree.26_4",
+        "formats": [
+          129,
+          129
+        ],
+        "min_format": 129,
+        "max_format": 129,
+        "neoforge:conditions": [
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "mr_clifftree"
+          }
+        ]
+      },
+      {
+        "directory": "overlay.no_carvers.26_4",
+        "formats": [
+          129,
+          129
+        ],
+        "min_format": 129,
+        "max_format": 129,
+        "neoforge:conditions": [
+          {
+            "type": "tectonic:config",
+            "key": "no_carvers"
+          }
+        ]
+      },
+      {
+        "directory": "overlay.ore_fix.26_4",
+        "formats": [
+          129,
+          129
+        ],
+        "min_format": 129,
+        "max_format": 129,
+        "neoforge:conditions": [
+          {
+            "type": "tectonic:config",
+            "key": "ore_fix"
+          }
+        ]
+      },
+      {
+        "directory": "overlay.ultrasmooth.26_4",
+        "formats": [
+          129,
+          129
+        ],
+        "min_format": 129,
+        "max_format": 129,
+        "neoforge:conditions": [
+          {
+            "type": "tectonic:config",
+            "key": "ultrasmooth"
           }
         ]
       }
@@ -150,6 +273,51 @@
             "mr_clifftree",
             "clifftree"
           ]
+        }
+      },
+      {
+        "directory": "overlay.terratonic.26_4",
+        "condition": {
+          "condition": "tectonic:game_version",
+          "prefix": "26.4.",
+          "required_mods": [
+            "terralith"
+          ]
+        }
+      },
+      {
+        "directory": "overlay.clifftree.26_4",
+        "condition": {
+          "condition": "tectonic:game_version",
+          "prefix": "26.4.",
+          "any_mods": [
+            "mr_clifftree",
+            "clifftree"
+          ]
+        }
+      },
+      {
+        "directory": "overlay.no_carvers.26_4",
+        "condition": {
+          "condition": "tectonic:game_version",
+          "prefix": "26.4.",
+          "config_key": "no_carvers"
+        }
+      },
+      {
+        "directory": "overlay.ore_fix.26_4",
+        "condition": {
+          "condition": "tectonic:game_version",
+          "prefix": "26.4.",
+          "config_key": "ore_fix"
+        }
+      },
+      {
+        "directory": "overlay.ultrasmooth.26_4",
+        "condition": {
+          "condition": "tectonic:game_version",
+          "prefix": "26.4.",
+          "config_key": "ultrasmooth"
         }
       }
     ]

@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:sub",
+  "left": -0.3,
+  "right": "minecraft:overworld/noise_router/vein_gap"
+}

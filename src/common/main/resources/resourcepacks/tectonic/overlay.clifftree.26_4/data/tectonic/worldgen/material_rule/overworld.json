@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:sequence",
+  "sequence": [
+    {
+      "type": "lithostitched:reference",
+      "rules": "clifftree:clifftree"
+    },
+    {
+      "type": "minecraft:ore_vein",
+      "density": "minecraft:overworld/ore_vein/copper_density",
+      "filler_block": "minecraft:granite",
+      "filler_gap": "minecraft:overworld/ore_vein/gap",
+      "ore_block": "minecraft:copper_ore",
+      "raw_ore_block": "minecraft:raw_copper_block",
+      "raw_ore_chance": 0.02,
+      "richness": "minecraft:overworld/ore_vein/richness"
+    },
+    {
+      "type": "minecraft:ore_vein",
+      "density": "minecraft:overworld/ore_vein/iron_density",
+      "filler_block": "minecraft:tuff",
+      "filler_gap": "minecraft:overworld/ore_vein/gap",
+      "ore_block": "minecraft:deepslate_iron_ore",
+      "raw_ore_block": "minecraft:raw_iron_block",
+      "raw_ore_chance": 0.02,
+      "richness": "minecraft:overworld/ore_vein/richness"
+    },
+    {
+      "type": "minecraft:block",
+      "result_state": {
+        "Name": "minecraft:stone"
+      }
+    }
+  ]
+}

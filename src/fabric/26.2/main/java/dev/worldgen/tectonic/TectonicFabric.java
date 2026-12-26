@@ -1,9 +1,11 @@
 package dev.worldgen.tectonic;
 
+import com.mojang.serialization.MapCodec;
 import dev.worldgen.lithostitched.api.registry.LithostitchedBuiltInRegistries;
 import dev.worldgen.tectonic.command.TectonicCommand;
 import dev.worldgen.tectonic.lithostitched.ConfigLoadPredicate;
 import dev.worldgen.tectonic.lithostitched.SetHeightLimitsModifier;
+import dev.worldgen.tectonic.worldgen.placementmodifier.HeightStabilizedCount;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.fabricmc.fabric.api.resource.conditions.v1.ResourceConditions;
@@ -13,6 +15,7 @@ import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.world.level.levelgen.DensityFunction;
 
 import static dev.worldgen.tectonic.Tectonic.id;
 
@@ -24,9 +27,10 @@ public class TectonicFabric implements ModInitializer {
         CommandRegistrationCallback.EVENT.register((dispatcher, _, _) -> TectonicCommand.register(dispatcher));
         
         ResourceConditions.register(ConfigResourceCondition.TYPE);
+        ResourceConditions.register(GameVersionResourceCondition.TYPE);
 
-        Tectonic.registerDensityFunctionTypes((name, codec) -> Registry.register(BuiltInRegistries.DENSITY_FUNCTION_TYPE, id(name), codec));
-        Tectonic.registerPlacementModifierTypes((name, type) -> Registry.register(BuiltInRegistries.PLACEMENT_MODIFIER_TYPE, id(name), type));
+        Tectonic.registerDensityFunctionTypes((name, codec) -> Registry.register(BuiltInRegistries.DENSITY_FUNCTION_TYPE, id(name), (MapCodec<? extends DensityFunction>) codec));
+        Registry.register(BuiltInRegistries.PLACEMENT_MODIFIER_TYPE, id("height_stabilized_count"), HeightStabilizedCount.TYPE);
         Registry.register(LithostitchedBuiltInRegistries.MODIFIER_TYPE, id("set_height_limits"), SetHeightLimitsModifier.CODEC);
         Registry.register(LithostitchedBuiltInRegistries.LOAD_PREDICATE_TYPE, id("config"), ConfigLoadPredicate.CODEC);
 
