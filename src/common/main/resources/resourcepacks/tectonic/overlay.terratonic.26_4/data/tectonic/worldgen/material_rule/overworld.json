@@ -16,7 +16,7 @@
       "then_run": {
         "type": "minecraft:block",
         "result_state": {
-          "Name": "minecraft:bedrock"
+          "id": "minecraft:bedrock"
         }
       }
     },
@@ -92,8 +92,8 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:podzol",
-                              "Properties": {
+                              "id": "minecraft:podzol",
+                              "properties": {
                                 "snowy": "false"
                               }
                             }
@@ -110,7 +110,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:coarse_dirt"
+                              "id": "minecraft:coarse_dirt"
                             }
                           }
                         },
@@ -125,8 +125,8 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:podzol",
-                              "Properties": {
+                              "id": "minecraft:podzol",
+                              "properties": {
                                 "snowy": "false"
                               }
                             }
@@ -143,7 +143,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:coarse_dirt"
+                              "id": "minecraft:coarse_dirt"
                             }
                           }
                         }
@@ -172,7 +172,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:coarse_dirt"
+                              "id": "minecraft:coarse_dirt"
                             }
                           }
                         },
@@ -187,7 +187,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:tuff"
+                              "id": "minecraft:tuff"
                             }
                           }
                         }
@@ -219,7 +219,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:cobbled_deepslate"
+                                  "id": "minecraft:cobbled_deepslate"
                                 }
                               }
                             },
@@ -234,7 +234,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:tuff"
+                                  "id": "minecraft:tuff"
                                 }
                               }
                             },
@@ -249,7 +249,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:coarse_dirt"
+                                  "id": "minecraft:coarse_dirt"
                                 }
                               }
                             },
@@ -264,7 +264,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:tuff"
+                                  "id": "minecraft:tuff"
                                 }
                               }
                             },
@@ -279,7 +279,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:coarse_dirt"
+                                  "id": "minecraft:coarse_dirt"
                                 }
                               }
                             }
@@ -308,8 +308,8 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:grass_block",
-                          "Properties": {
+                          "id": "minecraft:grass_block",
+                          "properties": {
                             "snowy": "false"
                           }
                         }
@@ -349,7 +349,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:dripstone_block"
+                                    "id": "minecraft:dripstone_block"
                                   }
                                 }
                               }
@@ -378,7 +378,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:coarse_dirt"
+                                    "id": "minecraft:coarse_dirt"
                                   }
                                 }
                               }
@@ -396,7 +396,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:dirt_path"
+                              "id": "minecraft:dirt_path"
                             }
                           }
                         },
@@ -419,7 +419,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:coarse_dirt"
+                                "id": "minecraft:coarse_dirt"
                               }
                             }
                           }
@@ -461,7 +461,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:packed_mud"
+                                    "id": "minecraft:packed_mud"
                                   }
                                 }
                               }
@@ -490,14 +490,14 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:coarse_dirt"
+                                    "id": "minecraft:coarse_dirt"
                                   }
                                 }
                               },
                               {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:rooted_dirt"
+                                  "id": "minecraft:rooted_dirt"
                                 }
                               }
                             ]
@@ -522,7 +522,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:moss_block"
+                                "id": "minecraft:moss_block"
                               }
                             }
                           }
@@ -562,7 +562,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:clay"
+                                "id": "minecraft:clay"
                               }
                             }
                           },
@@ -577,7 +577,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:light_gray_terracotta"
+                                "id": "minecraft:light_gray_terracotta"
                               }
                             }
                           }
@@ -607,8 +607,8 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:podzol",
-                              "Properties": {
+                              "id": "minecraft:podzol",
+                              "properties": {
                                 "snowy": "false"
                               }
                             }
@@ -625,7 +625,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:coarse_dirt"
+                              "id": "minecraft:coarse_dirt"
                             }
                           }
                         },
@@ -640,7 +640,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:rooted_dirt"
+                              "id": "minecraft:rooted_dirt"
                             }
                           }
                         }
@@ -669,7 +669,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:magma_block"
+                              "id": "minecraft:magma_block"
                             }
                           }
                         },
@@ -684,7 +684,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:magma_block"
+                              "id": "minecraft:magma_block"
                             }
                           }
                         }
@@ -732,7 +732,7 @@
                                   "then_run": {
                                     "type": "minecraft:block",
                                     "result_state": {
-                                      "Name": "minecraft:rooted_dirt"
+                                      "id": "minecraft:rooted_dirt"
                                     }
                                   }
                                 }
@@ -748,7 +748,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:coarse_dirt"
+                                    "id": "minecraft:coarse_dirt"
                                   }
                                 }
                               }
@@ -806,7 +806,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:tuff"
+                              "id": "minecraft:tuff"
                             }
                           }
                         }
@@ -835,7 +835,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:coarse_dirt"
+                              "id": "minecraft:coarse_dirt"
                             }
                           }
                         },
@@ -850,7 +850,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:granite"
+                              "id": "minecraft:granite"
                             }
                           }
                         }
@@ -887,7 +887,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:coarse_dirt"
+                                "id": "minecraft:coarse_dirt"
                               }
                             }
                           }
@@ -911,7 +911,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:coarse_dirt"
+                                "id": "minecraft:coarse_dirt"
                               }
                             }
                           }
@@ -935,7 +935,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:coarse_dirt"
+                                "id": "minecraft:coarse_dirt"
                               }
                             }
                           }
@@ -959,7 +959,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:orange_terracotta"
+                                "id": "minecraft:orange_terracotta"
                               }
                             }
                           }
@@ -983,7 +983,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:orange_terracotta"
+                                "id": "minecraft:orange_terracotta"
                               }
                             }
                           }
@@ -1007,7 +1007,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:orange_terracotta"
+                                "id": "minecraft:orange_terracotta"
                               }
                             }
                           }
@@ -1031,7 +1031,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:red_sand"
+                                "id": "minecraft:red_sand"
                               }
                             }
                           }
@@ -1055,7 +1055,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:red_sand"
+                                "id": "minecraft:red_sand"
                               }
                             }
                           }
@@ -1079,7 +1079,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:red_sand"
+                                "id": "minecraft:red_sand"
                               }
                             }
                           }
@@ -1109,7 +1109,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:light_gray_terracotta"
+                              "id": "minecraft:light_gray_terracotta"
                             }
                           }
                         },
@@ -1124,7 +1124,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:clay"
+                              "id": "minecraft:clay"
                             }
                           }
                         },
@@ -1139,7 +1139,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:cyan_terracotta"
+                              "id": "minecraft:cyan_terracotta"
                             }
                           }
                         },
@@ -1151,7 +1151,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:stone"
+                              "id": "minecraft:stone"
                             }
                           }
                         }
@@ -1177,7 +1177,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:gravel"
+                          "id": "minecraft:gravel"
                         }
                       }
                     }
@@ -1204,7 +1204,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:granite"
+                              "id": "minecraft:granite"
                             }
                           }
                         },
@@ -1219,7 +1219,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:dripstone_block"
+                              "id": "minecraft:dripstone_block"
                             }
                           }
                         },
@@ -1234,7 +1234,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:gravel"
+                              "id": "minecraft:gravel"
                             }
                           }
                         }
@@ -1255,7 +1255,7 @@
                         {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:gravel"
+                            "id": "minecraft:gravel"
                           }
                         }
                       ]
@@ -1284,7 +1284,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:stone"
+                              "id": "minecraft:stone"
                             }
                           }
                         },
@@ -1299,7 +1299,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:gravel"
+                              "id": "minecraft:gravel"
                             }
                           }
                         }
@@ -1329,7 +1329,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:andesite"
+                              "id": "minecraft:andesite"
                             }
                           }
                         },
@@ -1344,7 +1344,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:gravel"
+                              "id": "minecraft:gravel"
                             }
                           }
                         }
@@ -1373,7 +1373,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:tuff"
+                              "id": "minecraft:tuff"
                             }
                           }
                         },
@@ -1388,7 +1388,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:coarse_dirt"
+                              "id": "minecraft:coarse_dirt"
                             }
                           }
                         }
@@ -1411,7 +1411,7 @@
                         {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:packed_ice"
+                            "id": "minecraft:packed_ice"
                           }
                         }
                       ]
@@ -1439,7 +1439,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:stone"
+                              "id": "minecraft:stone"
                             }
                           }
                         }
@@ -1458,7 +1458,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:sand"
+                        "id": "minecraft:sand"
                       }
                     }
                   },
@@ -1482,7 +1482,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:stone"
+                              "id": "minecraft:stone"
                             }
                           }
                         },
@@ -1497,7 +1497,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:stone"
+                              "id": "minecraft:stone"
                             }
                           }
                         },
@@ -1512,7 +1512,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:gravel"
+                              "id": "minecraft:gravel"
                             }
                           }
                         }
@@ -1541,7 +1541,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:clay"
+                              "id": "minecraft:clay"
                             }
                           }
                         }
@@ -1581,7 +1581,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:red_sand"
+                                    "id": "minecraft:red_sand"
                                   }
                                 }
                               },
@@ -1596,7 +1596,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:red_sand"
+                                    "id": "minecraft:red_sand"
                                   }
                                 }
                               },
@@ -1611,7 +1611,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:red_sand"
+                                    "id": "minecraft:red_sand"
                                   }
                                 }
                               },
@@ -1626,7 +1626,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:red_sand"
+                                    "id": "minecraft:red_sand"
                                   }
                                 }
                               },
@@ -1641,7 +1641,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:red_sand"
+                                    "id": "minecraft:red_sand"
                                   }
                                 }
                               },
@@ -1656,7 +1656,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:red_sand"
+                                    "id": "minecraft:red_sand"
                                   }
                                 }
                               },
@@ -1671,7 +1671,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:red_sand"
+                                    "id": "minecraft:red_sand"
                                   }
                                 }
                               },
@@ -1686,7 +1686,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:red_sand"
+                                    "id": "minecraft:red_sand"
                                   }
                                 }
                               },
@@ -1701,14 +1701,14 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:red_sand"
+                                    "id": "minecraft:red_sand"
                                   }
                                 }
                               },
                               {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:sand"
+                                  "id": "minecraft:sand"
                                 }
                               }
                             ]
@@ -1736,7 +1736,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:sand"
+                                    "id": "minecraft:sand"
                                   }
                                 }
                               },
@@ -1751,7 +1751,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:sand"
+                                    "id": "minecraft:sand"
                                   }
                                 }
                               },
@@ -1766,7 +1766,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:sand"
+                                    "id": "minecraft:sand"
                                   }
                                 }
                               },
@@ -1781,7 +1781,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:sand"
+                                    "id": "minecraft:sand"
                                   }
                                 }
                               },
@@ -1796,7 +1796,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:sand"
+                                    "id": "minecraft:sand"
                                   }
                                 }
                               },
@@ -1811,7 +1811,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:sand"
+                                    "id": "minecraft:sand"
                                   }
                                 }
                               },
@@ -1826,7 +1826,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:sand"
+                                    "id": "minecraft:sand"
                                   }
                                 }
                               },
@@ -1841,7 +1841,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:sand"
+                                    "id": "minecraft:sand"
                                   }
                                 }
                               },
@@ -1856,14 +1856,14 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:sand"
+                                    "id": "minecraft:sand"
                                   }
                                 }
                               },
                               {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:red_sand"
+                                  "id": "minecraft:red_sand"
                                 }
                               }
                             ]
@@ -1883,7 +1883,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:stone"
+                        "id": "minecraft:stone"
                       }
                     }
                   },
@@ -1921,7 +1921,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:grass_block"
+                                    "id": "minecraft:grass_block"
                                   }
                                 }
                               },
@@ -1936,7 +1936,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:coarse_dirt"
+                                    "id": "minecraft:coarse_dirt"
                                   }
                                 }
                               },
@@ -1951,7 +1951,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:grass_block"
+                                    "id": "minecraft:grass_block"
                                   }
                                 }
                               },
@@ -1966,7 +1966,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:coarse_dirt"
+                                    "id": "minecraft:coarse_dirt"
                                   }
                                 }
                               }
@@ -1996,7 +1996,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:packed_mud"
+                                    "id": "minecraft:packed_mud"
                                   }
                                 }
                               },
@@ -2011,7 +2011,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:packed_mud"
+                                    "id": "minecraft:packed_mud"
                                   }
                                 }
                               }
@@ -2021,7 +2021,7 @@
                         {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:sand"
+                            "id": "minecraft:sand"
                           }
                         }
                       ]
@@ -2061,7 +2061,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:moss_block"
+                                    "id": "minecraft:moss_block"
                                   }
                                 }
                               }
@@ -2082,7 +2082,7 @@
                               {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:sand"
+                                  "id": "minecraft:sand"
                                 }
                               }
                             ]
@@ -2126,14 +2126,14 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:coarse_dirt"
+                                    "id": "minecraft:coarse_dirt"
                                   }
                                 }
                               },
                               {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:cobblestone"
+                                  "id": "minecraft:cobblestone"
                                 }
                               }
                             ]
@@ -2158,7 +2158,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:coarse_dirt"
+                                "id": "minecraft:coarse_dirt"
                               }
                             }
                           }
@@ -2174,7 +2174,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:stone"
+                              "id": "minecraft:stone"
                             }
                           }
                         },
@@ -2189,7 +2189,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:coarse_dirt"
+                              "id": "minecraft:coarse_dirt"
                             }
                           }
                         }
@@ -2243,7 +2243,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:terracotta"
+                      "id": "minecraft:terracotta"
                     }
                   }
                 },
@@ -2260,7 +2260,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:blue_ice"
+                      "id": "minecraft:blue_ice"
                     }
                   }
                 },
@@ -2290,7 +2290,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:granite"
+                            "id": "minecraft:granite"
                           }
                         }
                       },
@@ -2305,8 +2305,8 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:basalt",
-                            "Properties": {
+                            "id": "minecraft:basalt",
+                            "properties": {
                               "axis": "y"
                             }
                           }
@@ -2336,7 +2336,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:calcite"
+                                  "id": "minecraft:calcite"
                                 }
                               }
                             }
@@ -2354,7 +2354,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:white_terracotta"
+                            "id": "minecraft:white_terracotta"
                           }
                         }
                       },
@@ -2377,7 +2377,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:stone"
+                                  "id": "minecraft:stone"
                                 }
                               }
                             }
@@ -2436,7 +2436,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:blackstone"
+                          "id": "minecraft:blackstone"
                         }
                       }
                     }
@@ -2467,7 +2467,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:smooth_basalt"
+                          "id": "minecraft:smooth_basalt"
                         }
                       }
                     }
@@ -2498,7 +2498,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:gravel"
+                          "id": "minecraft:gravel"
                         }
                       }
                     }
@@ -2506,7 +2506,7 @@
                   {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:gravel"
+                      "id": "minecraft:gravel"
                     }
                   }
                 ]
@@ -2559,7 +2559,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:stone"
+                          "id": "minecraft:stone"
                         }
                       }
                     }
@@ -2587,7 +2587,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:terracotta"
+                          "id": "minecraft:terracotta"
                         }
                       }
                     }
@@ -2618,7 +2618,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:granite"
+                          "id": "minecraft:granite"
                         }
                       }
                     }
@@ -2626,7 +2626,7 @@
                   {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:granite"
+                      "id": "minecraft:granite"
                     }
                   }
                 ]
@@ -2668,7 +2668,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:blackstone"
+                        "id": "minecraft:blackstone"
                       }
                     }
                   },
@@ -2687,8 +2687,8 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:basalt",
-                        "Properties": {
+                        "id": "minecraft:basalt",
+                        "properties": {
                           "axis": "y"
                         }
                       }
@@ -2709,7 +2709,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:gravel"
+                        "id": "minecraft:gravel"
                       }
                     }
                   },
@@ -2739,7 +2739,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:blackstone"
+                          "id": "minecraft:blackstone"
                         }
                       }
                     }
@@ -2770,7 +2770,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:smooth_basalt"
+                          "id": "minecraft:smooth_basalt"
                         }
                       }
                     }
@@ -2801,7 +2801,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:gravel"
+                          "id": "minecraft:gravel"
                         }
                       }
                     }
@@ -2832,7 +2832,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:moss_block"
+                          "id": "minecraft:moss_block"
                         }
                       }
                     }
@@ -2864,7 +2864,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:blackstone"
+                      "id": "minecraft:blackstone"
                     }
                   }
                 },
@@ -2879,7 +2879,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:smooth_basalt"
+                      "id": "minecraft:smooth_basalt"
                     }
                   }
                 },
@@ -2894,8 +2894,8 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:basalt",
-                      "Properties": {
+                      "id": "minecraft:basalt",
+                      "properties": {
                         "axis": "y"
                       }
                     }
@@ -2912,14 +2912,14 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:gravel"
+                      "id": "minecraft:gravel"
                     }
                   }
                 },
                 {
                   "type": "minecraft:block",
                   "result_state": {
-                    "Name": "minecraft:gravel"
+                    "id": "minecraft:gravel"
                   }
                 }
               ]
@@ -2956,7 +2956,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:stone"
+                            "id": "minecraft:stone"
                           }
                         }
                       },
@@ -2971,7 +2971,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:stone"
+                            "id": "minecraft:stone"
                           }
                         }
                       }
@@ -3009,7 +3009,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:white_terracotta"
+                              "id": "minecraft:white_terracotta"
                             }
                           }
                         }
@@ -3025,7 +3025,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:coarse_dirt"
+                            "id": "minecraft:coarse_dirt"
                           }
                         }
                       }
@@ -3074,7 +3074,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:deepslate_emerald_ore"
+                          "id": "minecraft:deepslate_emerald_ore"
                         }
                       }
                     }
@@ -3102,8 +3102,8 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:deepslate",
-                            "Properties": {
+                            "id": "minecraft:deepslate",
+                            "properties": {
                               "axis": "y"
                             }
                           }
@@ -3120,7 +3120,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:tuff"
+                            "id": "minecraft:tuff"
                           }
                         }
                       }
@@ -3166,7 +3166,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:stone"
+                            "id": "minecraft:stone"
                           }
                         }
                       }
@@ -3176,7 +3176,7 @@
                 {
                   "type": "minecraft:block",
                   "result_state": {
-                    "Name": "minecraft:stone"
+                    "id": "minecraft:stone"
                   }
                 }
               ]
@@ -3224,14 +3224,14 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:dripstone_block"
+                              "id": "minecraft:dripstone_block"
                             }
                           }
                         },
                         {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:stone"
+                            "id": "minecraft:stone"
                           }
                         }
                       ]
@@ -3259,14 +3259,14 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:dripstone_block"
+                              "id": "minecraft:dripstone_block"
                             }
                           }
                         },
                         {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:coarse_dirt"
+                            "id": "minecraft:coarse_dirt"
                           }
                         }
                       ]
@@ -3306,15 +3306,15 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:dripstone_block"
+                                    "id": "minecraft:dripstone_block"
                                   }
                                 }
                               },
                               {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:grass_block",
-                                  "Properties": {
+                                  "id": "minecraft:grass_block",
+                                  "properties": {
                                     "snowy": "false"
                                   }
                                 }
@@ -3368,8 +3368,8 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:deepslate_redstone_ore",
-                          "Properties": {
+                          "id": "minecraft:deepslate_redstone_ore",
+                          "properties": {
                             "lit": "false"
                           }
                         }
@@ -3399,8 +3399,8 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:deepslate",
-                            "Properties": {
+                            "id": "minecraft:deepslate",
+                            "properties": {
                               "axis": "y"
                             }
                           }
@@ -3417,7 +3417,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:blackstone"
+                            "id": "minecraft:blackstone"
                           }
                         }
                       }
@@ -3463,7 +3463,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:crimson_nylium"
+                            "id": "minecraft:crimson_nylium"
                           }
                         }
                       }
@@ -3473,7 +3473,7 @@
                 {
                   "type": "minecraft:block",
                   "result_state": {
-                    "Name": "minecraft:netherrack"
+                    "id": "minecraft:netherrack"
                   }
                 }
               ]
@@ -3528,8 +3528,8 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:water",
-                              "Properties": {
+                              "id": "minecraft:water",
+                              "properties": {
                                 "level": "0"
                               }
                             }
@@ -3555,7 +3555,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:calcite"
+                      "id": "minecraft:calcite"
                     }
                   }
                 },
@@ -3579,7 +3579,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:amethyst_block"
+                        "id": "minecraft:amethyst_block"
                       }
                     }
                   }
@@ -3604,7 +3604,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:calcite"
+                        "id": "minecraft:calcite"
                       }
                     }
                   }
@@ -3629,7 +3629,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:smooth_basalt"
+                        "id": "minecraft:smooth_basalt"
                       }
                     }
                   }
@@ -3642,7 +3642,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:calcite"
+                      "id": "minecraft:calcite"
                     }
                   }
                 }
@@ -3668,14 +3668,14 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:cobbled_deepslate"
+                      "id": "minecraft:cobbled_deepslate"
                     }
                   }
                 },
                 {
                   "type": "minecraft:block",
                   "result_state": {
-                    "Name": "minecraft:cobblestone"
+                    "id": "minecraft:cobblestone"
                   }
                 }
               ]
@@ -3695,7 +3695,7 @@
                 {
                   "type": "minecraft:block",
                   "result_state": {
-                    "Name": "minecraft:cobbled_deepslate"
+                    "id": "minecraft:cobbled_deepslate"
                   }
                 }
               ]
@@ -3725,7 +3725,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:calcite"
+                      "id": "minecraft:calcite"
                     }
                   }
                 },
@@ -3748,7 +3748,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:yellow_terracotta"
+                        "id": "minecraft:yellow_terracotta"
                       }
                     }
                   }
@@ -3772,7 +3772,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:red_sand"
+                        "id": "minecraft:red_sand"
                       }
                     }
                   }
@@ -3788,7 +3788,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:blackstone"
+                      "id": "minecraft:blackstone"
                     }
                   }
                 },
@@ -3803,7 +3803,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:smooth_basalt"
+                      "id": "minecraft:smooth_basalt"
                     }
                   }
                 },
@@ -3818,7 +3818,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:gravel"
+                      "id": "minecraft:gravel"
                     }
                   }
                 },
@@ -3850,7 +3850,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:gravel"
+                          "id": "minecraft:gravel"
                         }
                       }
                     }
@@ -3884,7 +3884,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:gravel"
+                          "id": "minecraft:gravel"
                         }
                       }
                     }
@@ -3918,7 +3918,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:gravel"
+                          "id": "minecraft:gravel"
                         }
                       }
                     }
@@ -3952,7 +3952,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:gravel"
+                          "id": "minecraft:gravel"
                         }
                       }
                     }
@@ -3986,7 +3986,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:gravel"
+                          "id": "minecraft:gravel"
                         }
                       }
                     }
@@ -4020,7 +4020,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:calcite"
+                          "id": "minecraft:calcite"
                         }
                       }
                     }
@@ -4054,7 +4054,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:calcite"
+                          "id": "minecraft:calcite"
                         }
                       }
                     }
@@ -4088,7 +4088,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:calcite"
+                          "id": "minecraft:calcite"
                         }
                       }
                     }
@@ -4122,7 +4122,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:calcite"
+                          "id": "minecraft:calcite"
                         }
                       }
                     }
@@ -4156,7 +4156,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:calcite"
+                          "id": "minecraft:calcite"
                         }
                       }
                     }
@@ -4173,7 +4173,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:calcite"
+                      "id": "minecraft:calcite"
                     }
                   }
                 },
@@ -4193,7 +4193,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:calcite"
+                        "id": "minecraft:calcite"
                       }
                     }
                   }
@@ -4228,7 +4228,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:calcite"
+                          "id": "minecraft:calcite"
                         }
                       }
                     }
@@ -4264,7 +4264,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:calcite"
+                          "id": "minecraft:calcite"
                         }
                       }
                     }
@@ -4300,7 +4300,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:calcite"
+                          "id": "minecraft:calcite"
                         }
                       }
                     }
@@ -4336,7 +4336,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:calcite"
+                          "id": "minecraft:calcite"
                         }
                       }
                     }
@@ -4372,7 +4372,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:calcite"
+                          "id": "minecraft:calcite"
                         }
                       }
                     }
@@ -4408,7 +4408,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:coarse_dirt"
+                          "id": "minecraft:coarse_dirt"
                         }
                       }
                     }
@@ -4444,7 +4444,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:coarse_dirt"
+                          "id": "minecraft:coarse_dirt"
                         }
                       }
                     }
@@ -4492,8 +4492,8 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:grass_block",
-                                "Properties": {
+                                "id": "minecraft:grass_block",
+                                "properties": {
                                   "snowy": "false"
                                 }
                               }
@@ -4531,8 +4531,8 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:grass_block",
-                                "Properties": {
+                                "id": "minecraft:grass_block",
+                                "properties": {
                                   "snowy": "false"
                                 }
                               }
@@ -4570,8 +4570,8 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:grass_block",
-                                "Properties": {
+                                "id": "minecraft:grass_block",
+                                "properties": {
                                   "snowy": "false"
                                 }
                               }
@@ -4600,8 +4600,8 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:grass_block",
-                              "Properties": {
+                              "id": "minecraft:grass_block",
+                              "properties": {
                                 "snowy": "false"
                               }
                             }
@@ -4641,7 +4641,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:coarse_dirt"
+                          "id": "minecraft:coarse_dirt"
                         }
                       }
                     }
@@ -4677,7 +4677,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:coarse_dirt"
+                          "id": "minecraft:coarse_dirt"
                         }
                       }
                     }
@@ -4713,7 +4713,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:coarse_dirt"
+                          "id": "minecraft:coarse_dirt"
                         }
                       }
                     }
@@ -4749,7 +4749,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:coarse_dirt"
+                          "id": "minecraft:coarse_dirt"
                         }
                       }
                     }
@@ -4785,7 +4785,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:coarse_dirt"
+                          "id": "minecraft:coarse_dirt"
                         }
                       }
                     }
@@ -4821,7 +4821,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:coarse_dirt"
+                          "id": "minecraft:coarse_dirt"
                         }
                       }
                     }
@@ -4830,7 +4830,7 @@
                 {
                   "type": "minecraft:block",
                   "result_state": {
-                    "Name": "minecraft:calcite"
+                    "id": "minecraft:calcite"
                   }
                 }
               ]
@@ -4862,7 +4862,7 @@
                 "then_run": {
                   "type": "minecraft:block",
                   "result_state": {
-                    "Name": "minecraft:terracotta"
+                    "id": "minecraft:terracotta"
                   }
                 }
               }
@@ -4912,7 +4912,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:coarse_dirt"
+                              "id": "minecraft:coarse_dirt"
                             }
                           }
                         },
@@ -4927,7 +4927,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:coarse_dirt"
+                              "id": "minecraft:coarse_dirt"
                             }
                           }
                         },
@@ -4942,7 +4942,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:coarse_dirt"
+                              "id": "minecraft:coarse_dirt"
                             }
                           }
                         },
@@ -4960,8 +4960,8 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:grass_block",
-                                  "Properties": {
+                                  "id": "minecraft:grass_block",
+                                  "properties": {
                                     "snowy": "false"
                                   }
                                 }
@@ -4970,7 +4970,7 @@
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:dirt"
+                                "id": "minecraft:dirt"
                               }
                             }
                           ]
@@ -5025,8 +5025,8 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:water",
-                                "Properties": {
+                                "id": "minecraft:water",
+                                "properties": {
                                   "level": "0"
                                 }
                               }
@@ -5035,8 +5035,8 @@
                           {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:mud",
-                              "Properties": {
+                              "id": "minecraft:mud",
+                              "properties": {
                                 "snowy": "false"
                               }
                             }
@@ -5088,8 +5088,8 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:water",
-                            "Properties": {
+                            "id": "minecraft:water",
+                            "properties": {
                               "level": "0"
                             }
                           }
@@ -5171,14 +5171,14 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:red_sandstone"
+                                  "id": "minecraft:red_sandstone"
                                 }
                               }
                             },
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:red_sand"
+                                "id": "minecraft:red_sand"
                               }
                             }
                           ]
@@ -5195,7 +5195,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:orange_terracotta"
+                            "id": "minecraft:orange_terracotta"
                           }
                         }
                       },
@@ -5210,7 +5210,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:white_terracotta"
+                            "id": "minecraft:white_terracotta"
                           }
                         }
                       },
@@ -5229,14 +5229,14 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:stone"
+                                "id": "minecraft:stone"
                               }
                             }
                           },
                           {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:gravel"
+                              "id": "minecraft:gravel"
                             }
                           }
                         ]
@@ -5283,7 +5283,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:orange_terracotta"
+                              "id": "minecraft:orange_terracotta"
                             }
                           }
                         }
@@ -5314,7 +5314,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:white_terracotta"
+                        "id": "minecraft:white_terracotta"
                       }
                     }
                   }
@@ -5370,7 +5370,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:air"
+                                "id": "minecraft:air"
                               }
                             }
                           },
@@ -5382,15 +5382,15 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:ice"
+                                "id": "minecraft:ice"
                               }
                             }
                           },
                           {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:water",
-                              "Properties": {
+                              "id": "minecraft:water",
+                              "properties": {
                                 "level": "0"
                               }
                             }
@@ -5421,7 +5421,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:packed_ice"
+                                  "id": "minecraft:packed_ice"
                                 }
                               }
                             },
@@ -5436,7 +5436,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:packed_ice"
+                                  "id": "minecraft:packed_ice"
                                 }
                               }
                             },
@@ -5451,14 +5451,14 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:ice"
+                                  "id": "minecraft:ice"
                                 }
                               }
                             },
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:snow_block"
+                                "id": "minecraft:snow_block"
                               }
                             }
                           ]
@@ -5483,7 +5483,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:stone"
+                                  "id": "minecraft:stone"
                                 }
                               }
                             },
@@ -5498,14 +5498,14 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:powder_snow"
+                                  "id": "minecraft:powder_snow"
                                 }
                               }
                             },
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:snow_block"
+                                "id": "minecraft:snow_block"
                               }
                             }
                           ]
@@ -5530,14 +5530,14 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:stone"
+                                  "id": "minecraft:stone"
                                 }
                               }
                             },
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:snow_block"
+                                "id": "minecraft:snow_block"
                               }
                             }
                           ]
@@ -5571,14 +5571,14 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:powder_snow"
+                                  "id": "minecraft:powder_snow"
                                 }
                               }
                             },
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:snow_block"
+                                "id": "minecraft:snow_block"
                               }
                             }
                           ]
@@ -5603,7 +5603,7 @@
                                 {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:stone"
+                                    "id": "minecraft:stone"
                                   }
                                 }
                               ]
@@ -5643,14 +5643,14 @@
                                         "then_run": {
                                           "type": "minecraft:block",
                                           "result_state": {
-                                            "Name": "minecraft:stone"
+                                            "id": "minecraft:stone"
                                           }
                                         }
                                       },
                                       {
                                         "type": "minecraft:block",
                                         "result_state": {
-                                          "Name": "minecraft:gravel"
+                                          "id": "minecraft:gravel"
                                         }
                                       }
                                     ]
@@ -5659,7 +5659,7 @@
                                 {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:stone"
+                                    "id": "minecraft:stone"
                                   }
                                 }
                               ]
@@ -5685,7 +5685,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:stone"
+                                  "id": "minecraft:stone"
                                 }
                               }
                             }
@@ -5720,14 +5720,14 @@
                                   "then_run": {
                                     "type": "minecraft:block",
                                     "result_state": {
-                                      "Name": "minecraft:sandstone"
+                                      "id": "minecraft:sandstone"
                                     }
                                   }
                                 },
                                 {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:sand"
+                                    "id": "minecraft:sand"
                                   }
                                 }
                               ]
@@ -5756,14 +5756,14 @@
                                   "then_run": {
                                     "type": "minecraft:block",
                                     "result_state": {
-                                      "Name": "minecraft:red_sandstone"
+                                      "id": "minecraft:red_sandstone"
                                     }
                                   }
                                 },
                                 {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:red_sand"
+                                    "id": "minecraft:red_sand"
                                   }
                                 }
                               ]
@@ -5780,7 +5780,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:stone"
+                                "id": "minecraft:stone"
                               }
                             }
                           }
@@ -5808,7 +5808,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:stone"
+                                  "id": "minecraft:stone"
                                 }
                               }
                             },
@@ -5823,7 +5823,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:coarse_dirt"
+                                  "id": "minecraft:coarse_dirt"
                                 }
                               }
                             }
@@ -5864,14 +5864,14 @@
                                     "then_run": {
                                       "type": "minecraft:block",
                                       "result_state": {
-                                        "Name": "minecraft:stone"
+                                        "id": "minecraft:stone"
                                       }
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
                                     "result_state": {
-                                      "Name": "minecraft:gravel"
+                                      "id": "minecraft:gravel"
                                     }
                                   }
                                 ]
@@ -5888,7 +5888,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:stone"
+                                  "id": "minecraft:stone"
                                 }
                               }
                             },
@@ -5914,8 +5914,8 @@
                                     "then_run": {
                                       "type": "minecraft:block",
                                       "result_state": {
-                                        "Name": "minecraft:grass_block",
-                                        "Properties": {
+                                        "id": "minecraft:grass_block",
+                                        "properties": {
                                           "snowy": "false"
                                         }
                                       }
@@ -5924,7 +5924,7 @@
                                   {
                                     "type": "minecraft:block",
                                     "result_state": {
-                                      "Name": "minecraft:dirt"
+                                      "id": "minecraft:dirt"
                                     }
                                   }
                                 ]
@@ -5945,14 +5945,14 @@
                                   "then_run": {
                                     "type": "minecraft:block",
                                     "result_state": {
-                                      "Name": "minecraft:stone"
+                                      "id": "minecraft:stone"
                                     }
                                   }
                                 },
                                 {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:gravel"
+                                    "id": "minecraft:gravel"
                                   }
                                 }
                               ]
@@ -5983,7 +5983,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:coarse_dirt"
+                                  "id": "minecraft:coarse_dirt"
                                 }
                               }
                             },
@@ -5998,8 +5998,8 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:podzol",
-                                  "Properties": {
+                                  "id": "minecraft:podzol",
+                                  "properties": {
                                     "snowy": "false"
                                   }
                                 }
@@ -6029,14 +6029,14 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:stone"
+                                  "id": "minecraft:stone"
                                 }
                               }
                             },
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:snow_block"
+                                "id": "minecraft:snow_block"
                               }
                             }
                           ]
@@ -6054,7 +6054,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:mud"
+                            "id": "minecraft:mud"
                           }
                         }
                       },
@@ -6069,8 +6069,8 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:mycelium",
-                            "Properties": {
+                            "id": "minecraft:mycelium",
+                            "properties": {
                               "snowy": "false"
                             }
                           }
@@ -6090,8 +6090,8 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:grass_block",
-                                "Properties": {
+                                "id": "minecraft:grass_block",
+                                "properties": {
                                   "snowy": "false"
                                 }
                               }
@@ -6100,7 +6100,7 @@
                           {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:dirt"
+                              "id": "minecraft:dirt"
                             }
                           }
                         ]
@@ -6145,8 +6145,8 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:water",
-                      "Properties": {
+                      "id": "minecraft:water",
+                      "properties": {
                         "level": "0"
                       }
                     }
@@ -6194,7 +6194,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:packed_ice"
+                              "id": "minecraft:packed_ice"
                             }
                           }
                         },
@@ -6209,7 +6209,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:packed_ice"
+                              "id": "minecraft:packed_ice"
                             }
                           }
                         },
@@ -6224,14 +6224,14 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:ice"
+                              "id": "minecraft:ice"
                             }
                           }
                         },
                         {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:snow_block"
+                            "id": "minecraft:snow_block"
                           }
                         }
                       ]
@@ -6256,7 +6256,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:stone"
+                              "id": "minecraft:stone"
                             }
                           }
                         },
@@ -6271,14 +6271,14 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:powder_snow"
+                              "id": "minecraft:powder_snow"
                             }
                           }
                         },
                         {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:snow_block"
+                            "id": "minecraft:snow_block"
                           }
                         }
                       ]
@@ -6295,7 +6295,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:stone"
+                        "id": "minecraft:stone"
                       }
                     }
                   },
@@ -6327,14 +6327,14 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:powder_snow"
+                              "id": "minecraft:powder_snow"
                             }
                           }
                         },
                         {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:dirt"
+                            "id": "minecraft:dirt"
                           }
                         }
                       ]
@@ -6359,7 +6359,7 @@
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:stone"
+                                "id": "minecraft:stone"
                               }
                             }
                           ]
@@ -6399,14 +6399,14 @@
                                     "then_run": {
                                       "type": "minecraft:block",
                                       "result_state": {
-                                        "Name": "minecraft:stone"
+                                        "id": "minecraft:stone"
                                       }
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
                                     "result_state": {
-                                      "Name": "minecraft:gravel"
+                                      "id": "minecraft:gravel"
                                     }
                                   }
                                 ]
@@ -6415,7 +6415,7 @@
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:stone"
+                                "id": "minecraft:stone"
                               }
                             }
                           ]
@@ -6440,7 +6440,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:stone"
+                              "id": "minecraft:stone"
                             }
                           }
                         }
@@ -6475,14 +6475,14 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:sandstone"
+                                  "id": "minecraft:sandstone"
                                 }
                               }
                             },
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:sand"
+                                "id": "minecraft:sand"
                               }
                             }
                           ]
@@ -6511,14 +6511,14 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:red_sandstone"
+                                  "id": "minecraft:red_sandstone"
                                 }
                               }
                             },
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:red_sand"
+                                "id": "minecraft:red_sand"
                               }
                             }
                           ]
@@ -6535,7 +6535,7 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:stone"
+                            "id": "minecraft:stone"
                           }
                         }
                       }
@@ -6560,7 +6560,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:stone"
+                          "id": "minecraft:stone"
                         }
                       }
                     }
@@ -6599,14 +6599,14 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:stone"
+                                    "id": "minecraft:stone"
                                   }
                                 }
                               },
                               {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:gravel"
+                                  "id": "minecraft:gravel"
                                 }
                               }
                             ]
@@ -6623,7 +6623,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:stone"
+                              "id": "minecraft:stone"
                             }
                           }
                         },
@@ -6638,7 +6638,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:dirt"
+                              "id": "minecraft:dirt"
                             }
                           }
                         },
@@ -6657,14 +6657,14 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:stone"
+                                  "id": "minecraft:stone"
                                 }
                               }
                             },
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:gravel"
+                                "id": "minecraft:gravel"
                               }
                             }
                           ]
@@ -6731,7 +6731,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:sand"
+                                  "id": "minecraft:sand"
                                 }
                               }
                             }
@@ -6755,7 +6755,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:sand"
+                                  "id": "minecraft:sand"
                                 }
                               }
                             }
@@ -6779,7 +6779,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:sand"
+                                  "id": "minecraft:sand"
                                 }
                               }
                             }
@@ -6803,7 +6803,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:sand"
+                                  "id": "minecraft:sand"
                                 }
                               }
                             }
@@ -6827,7 +6827,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:sand"
+                                  "id": "minecraft:sand"
                                 }
                               }
                             }
@@ -6851,7 +6851,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:sand"
+                                  "id": "minecraft:sand"
                                 }
                               }
                             }
@@ -6875,7 +6875,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:sand"
+                                  "id": "minecraft:sand"
                                 }
                               }
                             }
@@ -6899,7 +6899,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:clay"
+                                  "id": "minecraft:clay"
                                 }
                               }
                             }
@@ -6923,7 +6923,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:clay"
+                                  "id": "minecraft:clay"
                                 }
                               }
                             }
@@ -6947,7 +6947,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:clay"
+                                  "id": "minecraft:clay"
                                 }
                               }
                             }
@@ -6971,7 +6971,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:clay"
+                                  "id": "minecraft:clay"
                                 }
                               }
                             }
@@ -6995,7 +6995,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:clay"
+                                  "id": "minecraft:clay"
                                 }
                               }
                             }
@@ -7019,7 +7019,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:clay"
+                                  "id": "minecraft:clay"
                                 }
                               }
                             }
@@ -7043,7 +7043,7 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:clay"
+                                  "id": "minecraft:clay"
                                 }
                               }
                             }
@@ -7059,7 +7059,7 @@
                             "then_run": {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:gravel"
+                                "id": "minecraft:gravel"
                               }
                             }
                           }
@@ -7086,14 +7086,14 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:stone"
+                              "id": "minecraft:stone"
                             }
                           }
                         },
                         {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:snow_block"
+                            "id": "minecraft:snow_block"
                           }
                         }
                       ]
@@ -7112,14 +7112,14 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:mud"
+                        "id": "minecraft:mud"
                       }
                     }
                   },
                   {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:dirt"
+                      "id": "minecraft:dirt"
                     }
                   }
                 ]
@@ -7155,7 +7155,7 @@
               "then_run": {
                 "type": "minecraft:block",
                 "result_state": {
-                  "Name": "minecraft:sandstone"
+                  "id": "minecraft:sandstone"
                 }
               }
             }
@@ -7180,7 +7180,7 @@
               "then_run": {
                 "type": "minecraft:block",
                 "result_state": {
-                  "Name": "minecraft:red_sandstone"
+                  "id": "minecraft:red_sandstone"
                 }
               }
             }
@@ -7209,7 +7209,7 @@
                   "then_run": {
                     "type": "minecraft:block",
                     "result_state": {
-                      "Name": "minecraft:stone"
+                      "id": "minecraft:stone"
                     }
                   }
                 },
@@ -7239,14 +7239,14 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:sandstone"
+                            "id": "minecraft:sandstone"
                           }
                         }
                       },
                       {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:sand"
+                          "id": "minecraft:sand"
                         }
                       }
                     ]
@@ -7267,14 +7267,14 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:stone"
+                          "id": "minecraft:stone"
                         }
                       }
                     },
                     {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:gravel"
+                        "id": "minecraft:gravel"
                       }
                     }
                   ]
@@ -7313,7 +7313,7 @@
           "then_run": {
             "type": "minecraft:block",
             "result_state": {
-              "Name": "minecraft:mud"
+              "id": "minecraft:mud"
             }
           }
         }
@@ -7337,8 +7337,8 @@
           {
             "type": "minecraft:block",
             "result_state": {
-              "Name": "minecraft:deepslate",
-              "Properties": {
+              "id": "minecraft:deepslate",
+              "properties": {
                 "axis": "y"
               }
             }
@@ -7349,7 +7349,7 @@
     {
       "type": "minecraft:block",
       "result_state": {
-        "Name": "minecraft:stone"
+        "id": "minecraft:stone"
       }
     }
   ]
