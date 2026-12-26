@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:gradient",
+      "from_value": 17,
+      "to_value": -15,
+      "axis": "y",
+      "tiling": "clamp_to_edge",
+      "from_coordinate": -2048,
+      "to_coordinate": 2048
+    },
+    "right": "tectonic:terrain_spline/offset/final"
+  }
+}

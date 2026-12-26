@@ -1,6 +1,6 @@
 plugins {
     kotlin("jvm") version "2.1.21"
-    id("earth.terrarium.cloche") version "0.18.10"
+    id("earth.terrarium.cloche") version "0.19.13"
 }
 
 repositories {
@@ -20,7 +20,14 @@ repositories {
 }
 
 group = "dev.worldgen.tectonic"
-version = "3.0.25"
+version = "3.0.25+mc26.4-port1"
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(25))
+    }
+}
+
 val lithostitchedVersion = "1.6.3"
 val apollibVersion = "1.1.2"
 
@@ -80,6 +87,14 @@ cloche {
 
         dependencies {
             compileOnly("maven.modrinth:apollib:$apollibVersion-fabric-26.2")
+        }
+    }
+
+    val sharedLatest = common("shared:26.4") {
+        mixins.from(file("src/shared/26.4/main/tectonic.26.4.mixins.json"))
+
+        dependencies {
+            compileOnly("maven.modrinth:apollib:1.2.6-fabric-26.4")
         }
     }
 
@@ -246,4 +261,50 @@ cloche {
             server()
         }
     }
+
+    fabric("fabric:26.4") {
+        dependsOn(sharedLatest)
+
+        loaderVersion = "0.20.1"
+        minecraftVersion = "26.4.1"
+
+        dependencies {
+            fabricApi("0.170.1")
+            include("maven.modrinth:apollib:1.2.6-fabric-26.4")
+            modImplementation("maven.modrinth:apollib:1.2.6-fabric-26.4")
+            modImplementation("maven.modrinth:lithostitched:2.0.9-fabric-26.4")
+            modImplementation("com.terraformersmc:modmenu:22.0.0-rc.3")
+        }
+
+        includedClient()
+        runs {
+            client()
+            server()
+        }
+
+        metadata {
+            entrypoint("main") { value = "dev.worldgen.tectonic.TectonicFabric" }
+            entrypoint("modmenu") { value = "dev.worldgen.tectonic.compat.TectonicModMenuCompat" }
+        }
+    }
+
+    neoforge("neoforge:26.4") {
+        dependsOn(sharedLatest)
+
+        loaderVersion = "26.4.1.5-beta"
+        minecraftVersion = "26.4.1"
+
+        dependencies {
+            legacyClasspath("maven.modrinth:apollib:1.2.6-neoforge-26.4")
+            include("maven.modrinth:apollib:1.2.6-neoforge-26.4")
+            modImplementation("maven.modrinth:apollib:1.2.6-neoforge-26.4")
+            modImplementation("maven.modrinth:lithostitched:2.0.9-neoforge-26.4")
+        }
+
+        runs {
+            client()
+            server()
+        }
+    }
+
 }

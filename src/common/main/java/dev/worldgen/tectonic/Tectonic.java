@@ -3,12 +3,10 @@ package dev.worldgen.tectonic;
 import com.mojang.serialization.MapCodec;
 import dev.worldgen.apollib.config.ApollibConfigHolder;
 import dev.worldgen.tectonic.config.ConfigState;
-import dev.worldgen.tectonic.worldgen.placementmodifier.HeightStabilizedCount;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.levelgen.DensityFunction;
-import net.minecraft.world.level.levelgen.placement.PlacementModifierType;
 import net.msrandom.multiplatform.annotations.Expect;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -56,9 +54,6 @@ public class Tectonic {
     @Expect
     public static void registerDensityFunctionTypes(BiConsumer<String, MapCodec<? extends DensityFunction>> consumer);
     
-    public static void registerPlacementModifierTypes(BiConsumer<String, PlacementModifierType<?>> consumer) {
-        consumer.accept("height_stabilized_count", HeightStabilizedCount.TYPE);
-    }
 
     public static boolean isEnabled() {
         return Tectonic.CONFIG.getState().general.modEnabled;

@@ -1,0 +1,91 @@
+{
+  "aquifers": {
+    "barrier": "minecraft:overworld/noise_router/barrier",
+    "exclusion": {
+      "type": "minecraft:min",
+      "left": {
+        "type": "minecraft:sub",
+        "left": -0.225,
+        "right": "minecraft:overworld/noise_router/erosion"
+      },
+      "right": {
+        "type": "minecraft:max",
+        "left": {
+          "type": "minecraft:sub",
+          "left": "minecraft:overworld/noise_router/depth",
+          "right": 0.9
+        },
+        "right": 0.0
+      }
+    },
+    "fluid_level_floodedness": "minecraft:overworld/noise_router/fluid_level_floodedness",
+    "fluid_level_spread": "minecraft:overworld/noise_router/fluid_level_spread",
+    "lava": "minecraft:overworld/noise_router/lava",
+    "surface_level": "minecraft:overworld/noise_router/preliminary_surface_level"
+  },
+  "default_fluid": "minecraft:water",
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "material_rule": "tectonic:overworld",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "chunk_surface_level": "minecraft:overworld/noise_router/preliminary_surface_level",
+    "continents": "minecraft:overworld/noise_router/continents",
+    "depth": "minecraft:overworld/noise_router/depth",
+    "erosion": "minecraft:overworld/noise_router/erosion",
+    "final_density": "minecraft:overworld/noise_router/final_density",
+    "ridges": "minecraft:overworld/noise_router/ridges",
+    "temperature": "minecraft:overworld/noise_router/temperature",
+    "vegetation": "minecraft:overworld/noise_router/vegetation"
+  },
+  "sea_level": 63,
+  "spawn_target": [
+    {
+      "minecraft:overworld/continents": [
+        -0.11,
+        1.0
+      ],
+      "minecraft:overworld/erosion": [
+        -1.0,
+        1.0
+      ],
+      "minecraft:overworld/ridges": [
+        -1.0,
+        -0.16
+      ],
+      "minecraft:overworld/temperature": [
+        -1.0,
+        1.0
+      ],
+      "minecraft:overworld/vegetation": [
+        -1.0,
+        1.0
+      ]
+    },
+    {
+      "minecraft:overworld/continents": [
+        -0.11,
+        1.0
+      ],
+      "minecraft:overworld/erosion": [
+        -1.0,
+        1.0
+      ],
+      "minecraft:overworld/ridges": [
+        0.16,
+        1.0
+      ],
+      "minecraft:overworld/temperature": [
+        -1.0,
+        1.0
+      ],
+      "minecraft:overworld/vegetation": [
+        -1.0,
+        1.0
+      ]
+    }
+  ]
+}

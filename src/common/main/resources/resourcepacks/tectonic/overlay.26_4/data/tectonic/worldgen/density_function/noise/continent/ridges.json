@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:slice",
+  "axis": "y",
+  "coordinate": 0,
+  "input": "tectonic:__constants/noise/ridge"
+}
