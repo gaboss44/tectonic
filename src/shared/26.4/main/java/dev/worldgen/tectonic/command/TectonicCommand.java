@@ -5,6 +5,7 @@ import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import com.mojang.brigadier.context.CommandContext;
 import dev.worldgen.tectonic.Tectonic;
 import net.minecraft.ChatFormatting;
+import net.minecraft.commands.CommandPermissionLevels;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -41,7 +42,7 @@ public class TectonicCommand {
         addTarget(locate, "cherry_valley", LocateTargets.CHERRY_VALLEY, () -> true);
 
         dispatcher.register(
-            literal("tectonic").requires(Tectonic::canRunCommand)
+            literal("tectonic").requires(hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS))
             .then(literal("debug").executes(TectonicCommand::debugOutput))
             .then(locate)
         );
