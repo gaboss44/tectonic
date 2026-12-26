@@ -117,7 +117,7 @@ public class TectonicNeoforge {
                                 effectiveOverlays.add(resourceGetter.apply(info, path + "/" + s));
                             }
 
-                            return Stream.of(new CompositePackResources(baseResources, effectiveOverlays));
+                            return Stream.of(new OverlayedPackResources(baseResources, effectiveOverlays));
                         }
                     }
                 },
