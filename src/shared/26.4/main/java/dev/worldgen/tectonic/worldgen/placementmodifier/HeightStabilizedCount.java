@@ -36,8 +36,8 @@ public class HeightStabilizedCount implements PlacementModifier {
 
     @Override
     public void modify(PlacementContext context, RandomSource random, BlockPos pos, Consumer<BlockPos> output) {
-        int maxY = this.maxY.resolveY(context);
-        int minY = context.getMinGenY();
+        int maxY = this.maxY.resolveY(context.verticalAnchorContext());
+        int minY = context.getMinY();
         int spanY = maxY - minY;
         if (spanY <= 0) return;
         int count = (int) Math.ceil((spanY / 16.0f) * this.countPerSection);

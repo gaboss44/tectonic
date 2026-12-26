@@ -64,13 +64,13 @@ public class TectonicCommand {
 
         message(source, getRegion(
             get(dfRegistry.getOrThrow(key("noise/continent/erosion")), randomState, origin),
-            get(dfRegistry.getOrThrow(key("noise/region_selector")), helper, origin)
+            get(dfRegistry.getOrThrow(key("noise/region_selector")), randomState, origin)
         ));
 
         message(source, Component.translatableWithFallback(
             "command.tectonic.depth_cutoff",
             "Depth cutoff: %s",
-            get(dfRegistry.getOrThrow(key("__constants/cave/depth_cutoff")), helper, origin)
+            get(dfRegistry.getOrThrow(key("__constants/cave/depth_cutoff")), randomState, origin)
         ));
 
         return 1;
